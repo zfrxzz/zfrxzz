@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="62" viewBox="0 0 540 62" role="img" aria-label="Web Application Pentesting">
+      <rect x="0.5" y="0.5" width="539" height="61" rx="7" fill="#132133" stroke="#293c53"/>
+      <path d="M 0 55 V 7 Q 0 0 7 0 H 5 V 62" stroke="#5eaccf" stroke-width="3" fill="none"/>
+      
+      <text x="20" y="40" fill="#d9e6f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0.2">Web Application Pentesting</text>
+      <path d="M 451 50 Q 484 43, 510 49 T 533 50" stroke="#5eaccf" stroke-opacity=".25" stroke-width="1.5" fill="none"/>
+    </svg>
