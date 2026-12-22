@@ -50,8 +50,10 @@ A collection of things I've built, researched, or spent way too much time figuri
 
 | Project | Description | Status |
 |:---|:---|:---:|
-| **PacketSpace** | Interactive network packet visualization with timeline playback and packet-level inspection. | ![WIP](https://img.shields.io/badge/WIP-e3b341?style=flat-square) |
-| **Android ADB Security Research** | Remote ADB exploitation, exposed debugging interfaces, shell access, and controlled attack simulations. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
+| **GitGhost** | Interactive command-line toolkit for Git repository forensics, history exploration, and recovery. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
+| **KitsuOto** | Browser-based audio forensics workbench for audio visualization, analysis, and investigation. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
+| **AfterShark** | Browser-based network packet visualization with timeline playback, traffic filtering, and packet-level inspection. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
+| **Android ADB Security Research** | Research into exposed Android debugging interfaces, remote access risks, and controlled security testing. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
 | **SME Security Assessment** | STRIDE-based threat modeling, Active Directory, RBAC, MFA, and patch management validation. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
 | **SajaPicks** | Full-stack web application built with React, Spring Boot, and PostgreSQL, implementing RBAC and input validation. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
 | **LOGIKARP** | Gamified learning platform for logic circuits with interactive circuit simulators and empirical usability evaluation. | ![DONE](https://img.shields.io/badge/DONE-238636?style=flat-square) |
@@ -84,17 +86,10 @@ I like figuring out how things work, how they break, and occasionally how I mana
   <code>PHP</code> &nbsp;
   <code>HTML/CSS</code> &nbsp;
   <code>Linux</code> &nbsp;
-  <code>Git</code> &nbsp;
-  <code>Kali Linux</code> &nbsp;
-  <code>Cisco Packet Tracer</code> &nbsp;
   <code>Burp Suite</code> &nbsp;
-  <code>SQLmap</code> &nbsp;
-  <code>BloodHound</code> &nbsp;
-  <code>Impacket</code> &nbsp;
-  <code>NetExec</code> &nbsp;
   <code>Nmap</code> &nbsp;
   <code>Wireshark</code> &nbsp;
-  <code>Metasploit</code> &nbsp;
+  <code>BloodHound</code> &nbsp;
   <code>Ghidra</code> &nbsp;
   <code>FTK Imager</code> &nbsp;
   <code>ADB</code>
